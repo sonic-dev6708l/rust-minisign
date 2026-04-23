@@ -23,7 +23,7 @@ getrandom = { version = "0.2", optional = false, default-features = false, featu
 getrandom = { version = "0.2", optional = false, default-features = false }
 
 [dependencies]
-scrypt = { version = "0.11.0", default-features = false }
+scrypt = { version = "0.12.0", default-features = false }
 ct-codecs = "1.1.3"
 
 [target.'cfg(any(windows, unix))'.dependencies]
